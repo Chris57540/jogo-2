@@ -1,0 +1,83 @@
+body{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9tcyJGHY4OKfIsiHgdkpZ0T6SZw-6avbQgQ&s");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding:20px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    border-radius: 150px;
+}
+
+.resultado{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 80px;
+    box-shadow: 0 4px 8px darkgray;
+    background-color: rgb(0, 46, 253);
+    padding: 20px;
+    width: 90%;
+    max-width: 1000;
+    margin: 0 auto;
+    opacity: 0.5;
+}
+
+.botao{
+display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: center;
+    margin: 60px auto 0 auto;
+    border: 2px solid rgb(140, 23, 158);
+    border-radius: 80px;
+    box-shadow: 0 4px 8px rgb(37, 56, 138);
+    background-color: rgb(205, 50, 50);
+    padding: 20px;
+     width: 90%;
+     max-width: 1000;
+     opacity: 0.5;
+}
+
+input {
+    border-radius: 80px;
+    border: 2px solid purple;
+    box-shadow: 0 50px 50px darkgray;
+    font-size: 20px;
+}
+
+button{
+    background-color: orange;
+    border: 2px dotted black;
+    border-radius: 60px;
+    font-size: 20px;
+    padding: 10px 20px;
+    cursor: grabbing;
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    h1{
+        font-size: 22px;
+    }
+    h2{
+        font-size: 18;
+    }
+    .botao {
+        flex-direction: column;
+        gap: 10px;
+    }
+    input {
+        font-size: 18px;
+    }
+    button {
+        width: 100%;
+    }
+}
